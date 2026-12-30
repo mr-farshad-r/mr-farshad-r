@@ -13,6 +13,7 @@ Gemfile.lock
 node_modules/
 
 # IDE
+.openidea/
 .idea/
 .vscode/
 *.swp
