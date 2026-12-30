@@ -10,27 +10,51 @@ en:
   experience: Experience
   connect: Connect
   latest_post: Latest Post
-  lead: I'm a front-end engineer and team lead with 10+ years of experience building web and mobile products with React, TypeScript, and JavaScript.
-  intro: I lead front-end teams, mentor engineers, and work across product, design, and back-end disciplines to turn complex requirements into accessible, scalable user experiences.
+  lead: I’ve spent more than 14 years building web applications, from internal reporting tools to live games and financial products. Today I work mainly with React and TypeScript.
+  intro: I enjoy figuring out what makes a screen hard to use and working with the team to fix it. I’ve taught full-stack web development and still love helping developers grow.
   quality: Quality & Delivery
-  job_1: Specialist (Team Lead) / Senior Front-End Engineer
-  job_1_date: 2023 — Present
-  job_1_text: Leading and mentoring a front-end team while delivering scalable fintech applications with React, Redux, TypeScript, Webpack, testing, accessibility, and CI/CD.
-  job_2: Senior Front-End Developer
-  job_2_date: 2022 — 2023
-  job_2_text: Built enterprise software for the German market using React, React Query, SharePoint, PnP.js, and Highcharts.
-  job_3: Programming Teacher
-  job_3_date: 2017 — 2023
-  job_3_text: Taught and mentored students across front-end and back-end web development, from JavaScript and React to Node.js and databases.
-  job_4: Earlier Experience
-  job_4_date: 2012 — 2022
-  job_4_text: Co-founded a Cardano NFT product, led front-end teams, and shipped ERP, CRM, payments, real-time games, dashboards, and React Native applications.
+  jobs:
+    - title: Specialist Front-End Engineer
+      company: Snapp! Pay
+      dates: Oct 2023 – Present
+      description: I lead the front-end team and work on the loan app, payment features and admin panels with React, TypeScript and Redux. I review code, mentor developers and help improve performance, accessibility and our CI/CD workflows.
+    - title: Senior Front-End Developer
+      company: Techran
+      dates: Jun 2022 – Oct 2023
+      description: I built SharePoint and Power Apps tools for German clients. I used React, React Query, Redux and PnP.js to bring data into the interface and Highcharts to turn it into interactive reports.
+    - title: Web Development Instructor
+      company: Laitec, Sharif University
+      dates: Jun 2017 – Mar 2023
+      description: I designed courses and workshops where students built web apps from scratch. We started with HTML, CSS and JavaScript, then built React interfaces and APIs with Node.js, Express, MySQL, MongoDB and Redis.
+    - title: Co-founder and Full-Stack Developer
+      company: Fake Factory
+      dates: 2021 – 2022
+      description: I co-founded a Cardano NFT project and built its web apps with React, Next.js and Node.js. I connected the apps to the Cardano network and Discord.
+    - title: Front-End Team Lead
+      company: Calistu
+      dates: Aug 2020 – Oct 2021
+      description: I led four developers building HR tools, ERP and CRM systems for businesses in the UAE. We built the interfaces with React, Next.js, MUI and Ant Design and used Socket.IO for live updates.
+    - title: Senior Front-End Developer
+      company: IDPF
+      dates: Apr 2020 – Aug 2020
+      description: I built Amin Pardakht’s web and mobile payment apps and admin panels with React, React Native and Redux. I also worked on Vestigo’s tools for processing and reporting on large datasets.
+    - title: IoT Developer
+      company: Freelance
+      dates: 2020 – Present
+      description: I build systems that collect live readings from sensors and connected devices using C++, Arduino, ESP boards, Raspberry Pi and MQTT.
+    - title: Front-End Developer
+      company: Parto Hoshmande Verna
+      dates: Jun 2018 – Mar 2020
+      description: I led five developers building a live video trivia game and its admin panels with React and React Native. We used WebSockets, MQTT and Ably to keep players in sync during each round.
+    - title: Front-End Developer
+      company: Project-based work
+      dates: Mar 2012 – Mar 2019
+      description: I built dashboards, reporting tools and data-entry forms with jQuery, Bootstrap, PHP, CodeIgniter and MySQL. I set up role-based permissions so each team could access the tools it needed.
   linkedin_detail: View professional profile
   email_detail: Send a message
   all_posts: All posts →
   profile: Profile
   about_description: Learn about Farshad Roozbahani's experience, technical skills, tools, and contact details.
-  profile_text: Front-End Engineer and team lead with 10+ years of experience building web and mobile products. I specialize in React and TypeScript, lead and mentor engineering teams, and care deeply about accessible, maintainable interfaces.
   tools: Tools & DevOps
   contact: Contact
   blog_title: Blog
@@ -56,27 +80,51 @@ fa:
   experience: سابقه کاری
   connect: راه‌های ارتباطی
   latest_post: تازه‌ترین نوشته
-  lead: بیش از ۱۰ سال است که با React، TypeScript و JavaScript برای وب و موبایل محصول می‌سازم؛ این روزها هم در کنار برنامه‌نویسی، یک تیم فرانت‌اند را هدایت می‌کنم.
-  intro: از حل‌کردن مسئله‌های پیچیده و تبدیلشان به تجربه‌های ساده و روان لذت می‌برم. در این مسیر، کنار تیم‌های محصول، طراحی و بک‌اند کار می‌کنم و به رشد بچه‌های تیم هم اهمیت می‌دهم.
+  lead: بیش از ۱۴ سال است که برنامه‌های تحت وب می‌سازم. از ابزارهای گزارش‌گیری داخلی شروع کردم و بعد روی بازی‌های آنلاین و محصولات مالی کار کردم. این روزها بیشتر با React و TypeScript کار می‌کنم.
+  intro: دوست دارم بفهمم کاربر کجای کار به مشکل می‌خورد و همراه تیم راهی برای ساده‌تر کردن آن پیدا کنم. چند سال هم توسعهٔ فرانت‌اند و بک‌اند درس داده‌ام و هنوز یکی از لذت‌های کارم کمک به رشد برنامه‌نویس‌هاست.
   quality: کیفیت و انتشار
-  job_1: رهبر تیم و مهندس ارشد فرانت‌اند
-  job_1_date: ۱۴۰۲ — اکنون
-  job_1_text: هدایت تیم فرانت‌اند و ساخت محصولات فین‌تک مقیاس‌پذیر؛ از معماری و کدنویسی با React و TypeScript تا تست، دسترس‌پذیری و CI/CD.
-  job_2: توسعه‌دهنده ارشد فرانت‌اند
-  job_2_date: ۱۴۰۱ — ۱۴۰۲
-  job_2_text: روی نرم‌افزارهای سازمانی بازار آلمان کار کردم و با React، React Query، SharePoint، PnP.js و Highcharts چند محصول را توسعه دادم.
-  job_3: مدرس برنامه‌نویسی
-  job_3_date: ۱۳۹۶ — ۱۴۰۲
-  job_3_text: به دانشجوها توسعه وب درس دادم؛ از JavaScript و React در فرانت‌اند تا Node.js و پایگاه داده در بک‌اند.
-  job_4: تجربه‌های قبلی
-  job_4_date: ۱۳۹۱ — ۱۴۰۱
-  job_4_text: در این سال‌ها تجربه هم‌بنیان‌گذاری یک محصول NFT روی کاردانو و هدایت تیم‌های فرانت‌اند را داشتم و روی ERP، CRM، پرداخت، بازی آنلاین، داشبورد و اپلیکیشن React Native کار کردم.
+  jobs:
+    - title: مهندس متخصص فرانت‌اند
+      company: اسنپ‌پی
+      dates: آبان ۱۴۰۲ تا امروز
+      description: تیم فرانت‌اند را هدایت می‌کنم و با React، TypeScript و Redux روی اپلیکیشن وام، امکانات پرداخت و پنل‌های مدیریتی کار می‌کنم. کدها را بازبینی می‌کنم، به اعضای تیم مشاورهٔ فنی می‌دهم و در بهبود عملکرد، دسترس‌پذیری و فرایندهای CI/CD نقش دارم.
+    - title: توسعه‌دهندهٔ ارشد فرانت‌اند
+      company: تکران
+      dates: تیر ۱۴۰۱ تا آبان ۱۴۰۲
+      description: برای مشتریان آلمانی با SharePoint و Power Apps ابزارهای سازمانی ساختم. با React، React Query، Redux و PnP.js داده‌ها را در رابط کاربری نمایش دادم و با Highcharts گزارش‌های تعاملی طراحی کردم.
+    - title: مدرس توسعهٔ وب
+      company: لایتک، دانشگاه صنعتی شریف
+      dates: تیر ۱۳۹۶ تا اسفند ۱۴۰۱
+      description: دوره‌ها و کارگاه‌هایی طراحی کردم که در آن‌ها دانشجوها از صفر یک برنامهٔ تحت وب می‌ساختند. از HTML، CSS و JavaScript شروع می‌کردیم و بعد با React رابط کاربری می‌ساختیم و با Node.js، Express، MySQL، MongoDB و Redis بخش سرور را پیاده می‌کردیم.
+    - title: هم‌بنیان‌گذار و توسعه‌دهندهٔ فول‌استک
+      company: فیک فکتوری
+      dates: مهر ۱۴۰۰ تا خرداد ۱۴۰۱
+      description: یکی از بنیان‌گذاران پروژهٔ NFT روی کاردانو بودم. برنامه‌های وب پروژه را با React، Next.js و Node.js ساختم و آن‌ها را به شبکهٔ کاردانو و دیسکورد متصل کردم.
+    - title: سرپرست تیم فرانت‌اند
+      company: کالیستو
+      dates: شهریور ۱۳۹۹ تا مهر ۱۴۰۰
+      description: تیمی چهارنفره را برای ساخت ابزارهای منابع انسانی و سامانه‌های ERP و CRM برای کسب‌وکارهای امارات هدایت کردم. رابط کاربری را با React، Next.js، MUI و Ant Design ساختیم و برای نمایش لحظه‌ای تغییرات از Socket.IO استفاده کردیم.
+    - title: توسعه‌دهندهٔ ارشد فرانت‌اند
+      company: IDPF
+      dates: اردیبهشت تا شهریور ۱۳۹۹
+      description: نسخه‌های وب و موبایل اپلیکیشن امین پرداخت و پنل‌های مدیریتی آن را با React، React Native و Redux ساختم. در پروژهٔ Vestigo هم روی ابزارهای پردازش و گزارش‌گیری از داده‌های حجیم کار کردم.
+    - title: توسعه‌دهندهٔ اینترنت اشیا
+      company: فریلنسری
+      dates: خرداد ۱۳۹۹ تا امروز
+      description: برای جمع‌آوری لحظه‌ای داده‌های حسگرها و دستگاه‌های متصل به شبکه، با زبان C++‎، بردهای Arduino و ESP، رایانهٔ Raspberry Pi و پروتکل MQTT کار می‌کنم.
+    - title: توسعه‌دهندهٔ فرانت‌اند
+      company: پرتو هوشمند ورنا
+      dates: تیر ۱۳۹۷ تا اسفند ۱۳۹۸
+      description: تیمی پنج‌نفره را برای ساخت مسابقهٔ زندهٔ پرسش‌وپاسخ و پنل‌های مدیریتی آن با React و React Native هدایت کردم. با WebSocket، MQTT و Ably روند بازی را برای همهٔ شرکت‌کنندگان همگام نگه داشتیم.
+    - title: توسعه‌دهندهٔ فرانت‌اند
+      company: همکاری پروژه‌ای
+      dates: فروردین ۱۳۹۱ تا اسفند ۱۳۹۷
+      description: با jQuery، Bootstrap، PHP، CodeIgniter و MySQL داشبورد، ابزار گزارش‌گیری و فرم‌های ثبت اطلاعات ساختم. دسترسی کاربران را بر اساس نقششان تنظیم کردم تا هر تیم به ابزارهای مورد نیازش دسترسی داشته باشد.
   linkedin_detail: دیدن پروفایل من
   email_detail: برایم پیام بفرستید
   all_posts: دیدن همه نوشته‌ها ←
   profile: پروفایل
   about_description: کمی بیشتر درباره من، تجربه‌هایم، ابزارهایی که با آن‌ها کار می‌کنم و راه‌های ارتباطی‌ام بخوانید.
-  profile_text: من فرشاد روزبهانی‌ام؛ مهندس فرانت‌اند و رهبر تیم. بیشتر از ۱۰ سال است محصول وب و موبایل می‌سازم و تمرکز اصلی‌ام React و TypeScript است. کد تمیز، رابط دسترس‌پذیر و تیمی که هر روز بهتر شود برایم مهم‌اند.
   tools: ابزارها و DevOps
   contact: تماس
   blog_title: وبلاگ

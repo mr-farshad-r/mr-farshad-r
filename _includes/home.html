@@ -78,46 +78,18 @@
         <section class="section">
             <h2 class="section-title"><span class="num">03</span> {{ t.experience }}</h2>
             <ol class="experience-list">
+                {% for job in t.jobs %}
                 <li class="experience-item">
                     <div class="experience-heading">
                         <div>
-                            <h3>{{ t.job_1 }}</h3>
-                            <p>Snapp! Pay</p>
+                            <h3>{{ job.title | escape }}</h3>
+                            <p>{{ job.company | escape }}</p>
                         </div>
-                        <time datetime="2023-10">{{ t.job_1_date }}</time>
+                        <time>{{ job.dates }}</time>
                     </div>
-                    <p>{{ t.job_1_text }}</p>
+                    <p>{{ job.description | escape }}</p>
                 </li>
-                <li class="experience-item">
-                    <div class="experience-heading">
-                        <div>
-                            <h3>{{ t.job_2 }}</h3>
-                            <p>Techran</p>
-                        </div>
-                        <time>{{ t.job_2_date }}</time>
-                    </div>
-                    <p>{{ t.job_2_text }}</p>
-                </li>
-                <li class="experience-item">
-                    <div class="experience-heading">
-                        <div>
-                            <h3>{{ t.job_3 }}</h3>
-                            <p>LAITEC, Sharif University</p>
-                        </div>
-                        <time>{{ t.job_3_date }}</time>
-                    </div>
-                    <p>{{ t.job_3_text }}</p>
-                </li>
-                <li class="experience-item experience-item--earlier">
-                    <div class="experience-heading">
-                        <div>
-                            <h3>{{ t.job_4 }}</h3>
-                            <p>Fake Factory · Calistu · IDPF · Verna · Khaatam</p>
-                        </div>
-                        <time>{{ t.job_4_date }}</time>
-                    </div>
-                    <p>{{ t.job_4_text }}</p>
-                </li>
+                {% endfor %}
             </ol>
         </section>
 
