@@ -1,0 +1,27 @@
+<div{% unless include.about %} class="skill-col"{% endunless %}>
+    <h3>{% if page_lang == 'fa' %}فرانت‌اند{% else %}Front-End{% endif %}</h3>
+    <ul{% unless include.about %} class="skill-list"{% endunless %}>
+        <li>React, Next.js, React Native</li>
+        <li>TypeScript, JavaScript</li>
+        <li>HTML, CSS, Tailwind CSS</li>
+        <li>MUI, Ant Design</li>
+    </ul>
+</div>
+<div{% unless include.about %} class="skill-col"{% endunless %}>
+    <h3>{% if page_lang == 'fa' %}مدیریت داده و ارتباط با سرور{% else %}Data &amp; APIs{% endif %}</h3>
+    <ul{% unless include.about %} class="skill-list"{% endunless %}>
+        <li>Redux, React Query</li>
+        <li>React Router, React Hook Form</li>
+        <li>REST, GraphQL, WebSocket</li>
+        <li>Node.js</li>
+    </ul>
+</div>
+<div{% unless include.about %} class="skill-col"{% endunless %}>
+    <h3>{{ t.quality }}</h3>
+    <ul{% unless include.about %} class="skill-list"{% endunless %}>
+        <li>{% if page_lang == 'fa' %}دسترس‌پذیری{% else %}Accessibility{% endif %}</li>
+        <li>Cypress, Jest</li>
+        <li>Webpack, Vite</li>
+        <li>Git, Docker, CI/CD</li>
+    </ul>
+</div>

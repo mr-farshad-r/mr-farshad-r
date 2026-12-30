@@ -43,35 +43,7 @@
         <section class="section">
             <h2 class="section-title"><span class="num">02</span> {{ t.skills }}</h2>
             <div class="skills-grid skills-grid--three">
-                <div class="skill-col">
-                    <h3>{% if page.lang == 'fa' %}فرانت‌اند{% else %}Front-End{% endif %}</h3>
-                    <ul class="skill-list">
-                        <li>React, Next.js, React Native</li>
-                        <li>TypeScript, JavaScript</li>
-                        <li>Redux, React Query, Context API</li>
-                        <li>React Hook Form, React Router</li>
-                        <li>TailwindCSS, MUI, Ant Design</li>
-                    </ul>
-                </div>
-                <div class="skill-col">
-                    <h3>{% if page.lang == 'fa' %}بک‌اند{% else %}Back-End{% endif %}</h3>
-                    <ul class="skill-list">
-                        <li>Node.js, Express</li>
-                        <li>PHP, Laravel, CodeIgniter</li>
-                        <li>MongoDB, MySQL, Redis</li>
-                        <li>GraphQL, REST, WebSocket</li>
-                    </ul>
-                </div>
-                <div class="skill-col">
-                    <h3>{{ t.quality }}</h3>
-                    <ul class="skill-list">
-                        <li>Cypress, Jest, accessibility</li>
-                        <li>Webpack, Vite, ESLint</li>
-                        <li>Docker, Nginx, CI/CD</li>
-                        <li>GitHub, GitLab, Jira</li>
-                        <li>Figma, Postman, Swagger</li>
-                    </ul>
-                </div>
+                {% include skills.html %}
             </div>
         </section>
 

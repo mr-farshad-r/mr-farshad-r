@@ -25,37 +25,7 @@
     <section class="about-section">
         <h2>{{ t.skills }}</h2>
         <div class="about-skills">
-            <div>
-                <h3>{% if page_lang == 'fa' %}فرانت‌اند{% else %}Front-End{% endif %}</h3>
-                <ul>
-                    <li>React, React Native, Next.js</li>
-                    <li>TypeScript, JavaScript</li>
-                    <li>Redux, Context API, React Query</li>
-                    <li>React Hook Form, Apollo GraphQL</li>
-                    <li>TailwindCSS, MUI, Chakra, Ant Design</li>
-                    <li>Styled Components, SASS, CSS3, HTML5</li>
-                    <li>Webpack, Vite, ESLint, Prettier</li>
-                </ul>
-            </div>
-            <div>
-                <h3>{% if page_lang == 'fa' %}بک‌اند{% else %}Back-End{% endif %}</h3>
-                <ul>
-                    <li>Node.js, Express.js</li>
-                    <li>PHP, Laravel, CodeIgniter</li>
-                    <li>Python, Flask</li>
-                    <li>JWT, Socket.io, RabbitMQ</li>
-                    <li>MongoDB, MySQL, PostgreSQL, Redis</li>
-                </ul>
-            </div>
-            <div>
-                <h3>{{ t.tools }}</h3>
-                <ul>
-                    <li>Docker, Nginx, Apache</li>
-                    <li>Git, GitLab CI, GitHub</li>
-                    <li>Vercel, Heroku, Cloudflare</li>
-                    <li>Figma, Jira, Postman, Swagger</li>
-                </ul>
-            </div>
+            {% include skills.html about=true %}
         </div>
     </section>
 
